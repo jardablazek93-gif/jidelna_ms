@@ -1,59 +1,17 @@
 {
   "this": [
     {
-      "title": "Pondělí 16.11.2026",
-      "dateStr": "16.11.2026",
-      "presnidavka": "Grahamový rohlík s máslem a zeleninou, Mléko, Ovocný čaj",
-      "polevka": "Zeleninová s nudlemi",
-      "obed": "Zeleninové čevabčiči s vařenými brambory, Obloha, Ovocný čaj",
-      "svacina": "Mistrův chléb s budapešťskou pomazánkou, Zelenina, Mléko, Ovocný čaj"
-    },
-    {
-      "title": "Úterý 17. 11. 2026",
-      "dateStr": "17.11.2026",
-      "presnidavka": "Není zadané",
-      "polevka": "Není zadané",
-      "obed": "Není zadané",
-      "svacina": "Není zadané"
-    },
-    {
-      "title": "Středa 18.11.2026",
-      "dateStr": "18.11.2026",
-      "presnidavka": "Houska s máslem a džemem, Ovoce, Mléko, Ovocný čaj",
-      "polevka": "Bramboračka",
-      "obed": "Poděbradské vepřové maso s houskovými knedlíky, Ovocný čaj",
-      "svacina": "Chléb s bylinkovým máslem, Ovoce, Mléko, Ovocný čaj"
-    },
-    {
-      "title": "Čtvrtek 19.11.2026",
-      "dateStr": "19.11.2026",
-      "presnidavka": "Chléb Šumava s máslem a plátkovým sýrem, Ovoce, Mléko, Ovocný čaj",
-      "polevka": "Slepičí s rýží",
-      "obed": "Čočka na kyselo s vejcem na tvrdo a okurkou, Ovocný čaj",
-      "svacina": "Pomerančové řezy, Mléko, Ovoce, Ovocný čaj"
-    },
-    {
-      "title": "Pátek 20.11.2026",
-      "dateStr": "20.11.2026",
-      "presnidavka": "Cereální houska s taveným sýrem, Ovoce, Mléko, Ovocný čaj",
-      "polevka": "Česneková polévka s bramborem a vejcem",
-      "obed": "Filety z aljašské tresky pečené na bylinkách s bramborovou kaší, Obloha, Ovocný čaj",
-      "svacina": "Mistrův chléb s tvarohovo-mrkvovou pomazánkou, Mléko, Ovocný čaj"
-    }
-  ],
-  "next": [
-    {
       "title": "Pondělí 23.11.2026",
       "dateStr": "23.11.2026",
       "presnidavka": "Chléb Šumava s máslem a medem, Ovoce, Mléko, Ovocný čaj",
-      "polevka": "Čočková s krutonky",
+      "polevka": "Kmínová polévka s kapáním",
       "obed": "Smažené rybí filé s vařenými brambory, Čerstvá zelenina, Ovocný čaj",
       "svacina": "Bagetka s budapešťskou pomazánkou Ovoce, Mléko, Ovocný čaj"
     },
     {
       "title": "Úterý 24.11.2026",
       "dateStr": "24.11.2026",
-      "presnidavka": "Mistrův chléb s lučinou, Ovoce, Ochucené mléko, Ovocný čaj",
+      "presnidavka": "Mistrův chléb s lučinou, Ovoce, Mléko, Ovocný čaj",
       "polevka": "Zeleninová polévka s ovesnými vločkami",
       "obed": "Kuřecí maso na paprice s celozrnnými těstovinami, Ovocný čaj",
       "svacina": "Ovocná přesnídávka, Rohlík, Mléko, Ovocný čaj"
@@ -62,7 +20,7 @@
       "title": "Středa 25.11.2026",
       "dateStr": "25.11.2026",
       "presnidavka": "Loupák, Ovoce, Mléko, Ovocný čaj",
-      "polevka": "Kmínová polévka s kapáním",
+      "polevka": "Hrachová polévka s krutonky",
       "obed": "Špagety se sýrovou omáčkou se zeleninou, Ovocný čaj",
       "svacina": "Chléb Šumava s rybičkovou pomazánkou, Zelenina, Mléko, Ovocný čaj"
     },
@@ -80,7 +38,49 @@
       "presnidavka": "Cerea-houska s pomazánkovým máslem, Ovoce, Bílá káva, Ovocný čaj",
       "polevka": "Cibulová polévka s chlebovými krutonky",
       "obed": "Bulguroto s cizrnou a kořenovou zeleninou, sypané sýrem Gouda, Čerstvá zelenina, Ovocný čaj",
-      "svacina": "Chléb Šumava s taveným sýrem, Ovoce, Mléko, Ovocný čaj"
+      "svacina": "Chléb Šumava se žervé, Ovoce, Mléko, Ovocný čaj"
+    }
+  ],
+  "next": [
+    {
+      "title": "Pondělí 30.11.2026",
+      "dateStr": "30.11.2026",
+      "presnidavka": "Houska s máslem a plátkovým sýrem, Ovoce, Mléko, Ovocný čaj",
+      "polevka": "Polévka červené čočky s krutonky",
+      "obed": "Vepřové Švej-ču-žou s rýží, Ovocný čaj",
+      "svacina": "Pudink s piškoty, Ovoce, Mléko, Ovocný čaj"
+    },
+    {
+      "title": "Úterý 1.12.2026",
+      "dateStr": "01.12.2026",
+      "presnidavka": "Chléb Šumava s pomazánkovým máslem, Ovoce, Kakao, Ovocný čaj",
+      "polevka": "Bramboračka s houbami",
+      "obed": "Sekaná pečeně s bramborovou kaší, Červená řepa, Ovocný čaj",
+      "svacina": "Mistrův chléb se sýrovou pomazánkou, Ovoce, Mléko, Ovocný čaj"
+    },
+    {
+      "title": "Středa 2.12.2026",
+      "dateStr": "02.12.2026",
+      "presnidavka": "Cereálie s mlékem, Ovoce, Ovocný čaj",
+      "polevka": "Krupicová s vejcem",
+      "obed": "Vepřový moravský vrabec s dušeným špenátem a bramborovými knedlíky, Ovocný čaj",
+      "svacina": "Chléb s máslem a vejcem na tvrdo, Zelenina, Mléko, Ovocný čaj"
+    },
+    {
+      "title": "Čtvrtek 3.12.2026",
+      "dateStr": "03.12.2026",
+      "presnidavka": "Jogurt, Rohlík, Ovoce, Mléko, Ovocný čaj",
+      "polevka": "Rajčatová s těstovinovou rýží",
+      "obed": "Smažený kuřecí řízek s vařenými brambory, Okurkový salát se zakysanou smetanou, Ovocný čaj",
+      "svacina": "Chléb Šumava s rybičkovou pomazánkou, Zelenina, Mléko, Ovocný čaj"
+    },
+    {
+      "title": "Pátek 4.12.2026",
+      "dateStr": "04.12.2026",
+      "presnidavka": "Kukuřičný chlebíček se žervé, Ovoce, Mléko, Ovocný čaj",
+      "polevka": "Kuřecí s bulgurem",
+      "obed": "Štěpánská hovězí pečeně s těstovinami, Ovocný čaj",
+      "svacina": "Mistrův chléb s tvarohovo-mrkvovou pomazánkou, Mléko, Ovocný čaj"
     }
   ]
 }
